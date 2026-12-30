@@ -8,7 +8,7 @@ I build projects that explore how software works, from object-oriented applicati
 | --- | --- | --- |
 | [Source Code Evolution Analyzer](https://github.com/Jubz2341/PY-Driller) | Collaborative research project for mapping code changes and identifying potential bug fixes across file versions. | Python |
 | [CPU Scheduling Simulator](https://github.com/Jubz2341/CPU-Scheduling-Algorithms-Simulation) | Compares FCFS, Shortest Job Next and Round Robin scheduling strategies. | C |
-| [Airline Reservation Database](https://github.com/Jubz2341/Airline-Database) | Models an airline reservation system using a relational database. | Oracle SQL |
+| [Airline Reservation Database](https://github.com/Jubz2341/Airline-Database) | Models an airline reservation system using a relational database. | MySQL |
 | [File Monitoring System](https://github.com/Jubz2341/File-Watcher-Observer-Design-Pattern) | Monitors directory changes using an event-driven approach. | Java |
 | [Pizza Ordering System](https://github.com/Jubz2341/Pizza-Store-Design-Patterns) | Uses reusable design patterns for customizable pizza orders and pricing. | Java |
 | [Travel Brochure](https://github.com/Jubz2341/Travel-Brochure) | A website introducing travel destinations and information. | HTML |
