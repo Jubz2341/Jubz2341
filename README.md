@@ -1,4 +1,4 @@
-# Hi, I'm Jubz 👋
+# Hi, I'm Jubilee 👋
 
 I build projects that explore how software works, from object-oriented application design to operating systems, databases and source code analysis. This portfolio brings together my coursework, research collaborations and practical programming projects.
 
